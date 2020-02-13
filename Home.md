@@ -1,7 +1,7 @@
 ### Welcome to the Guuber wiki!
 
 Project Part 2
-* [Product Backlog]()
+* [Product Backlog](https://github.com/CMPUT301W20T11/Guuber/wiki/Product-Backlog)
 * [GUI Mock-up]()
 * [Storyboard]()
 * [Object Oriented Analysis]()
