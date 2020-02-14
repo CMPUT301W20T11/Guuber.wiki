@@ -13,16 +13,16 @@ This page includes any special terminology used in this application as well as r
 * ****Thumbs Down****:A type of rating, emblematic of a negative experience given from user to another. 
 * ****Pickup Location****: Current location of a Rider and the location where a driver is meant to pick up said Rider.
 * ****Dropoff Location****: Location where driver is meant to drop off a Rider.
-* ****Make Request****: 
-* ****Cancel Request****:
-* ****Current Requests****:
+* ****Make Request****: Riders can request for ride to their drop off location.
+* ****Cancel Request****: A request made can be canceled
+* ****Current Requests****: Pending for ride offer.
 * ****Profile****: Comprised of a users personal information/
 * ****Trips****: The number of transactions...
-* ****Estimated Fare****: 
-* ****Tip****: 
-* ****Accept****: 
-* ****Decline****: 
-* ****Offer Ride****: 
+* ****Estimated Fare****: The estimated price for the request.
+* ****Tip****: The amount you want to add on top of the estimated fare.
+* ****Accept****: An option to accept when a driver offer a ride.
+* ****Decline****: An option to refuse when a driver offer a ride.
+* ****Offer Ride****: Offer a ride for a request. 
 
 
 ## Competitor Products
