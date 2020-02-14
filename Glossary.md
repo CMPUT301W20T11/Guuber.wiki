@@ -4,28 +4,27 @@
 This page includes any special terminology used in this application as well as references to possible competitor products and our open source licences concerning this project.
 
 ## Terminology 
-* Driver: 
-* Rider: 
-* Username:
-* Password:
-* Phone #:
-* Email:
-* Rating: 
-* Thumbs Up:
-* Thumbs Down:
-* Pickup Location:
-* Dropoff Location:
-* Make Request:
+* Driver: A person who drives the rider from location A to location B.
+* Rider: A person who is driven from location A to location B.
+* Username: A unique (minimum 5) character string that distinguishes every user of the application, used to sign into and create a profile on our application.
+* Password: A (minimum 5) character string that is used along side a users username to login or sign up for the application.
+* Phone #: A 10 digit number, tied to every users account.
+* Email: A string that is used to distribute electronic messages by means from one computer user to one or more recipients via a network.
+* Rating: Comprised of a number of thumbs up and thumbs down given from users to other users.
+* Thumbs Up: A type of rating, emblematic of a positive experience given from user to another. 
+* Thumbs Down:A type of rating, emblematic of a negative experience given from user to another. 
+* Pickup Location: Current location of a Rider and the location where a driver is meant to pick up said Rider.
+* Dropoff Location: Location where driver is meant to drop off a Rider.
+* Make Request: 
 * Cancel Request:
 * Current Requests:
-* Profile:
-* Trips:
-* Estimated Fare:
-* Tip:
-* Accept:
+* Profile: Comprised of a users personal information/
+* Trips: The number of transactions...
+* Estimated Fare: 
+* Tip: 
+* Accept: 
 * Decline: 
-* Offer Ride:
-* 
+* Offer Ride: 
 
 
 ## Competitor Products
