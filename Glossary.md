@@ -26,6 +26,7 @@ This page includes any special terminology used in this application as well as r
 * ****Offer Ride****: Offer a ride for a request. 
 * ****QR-Bucks****: This is an In-app currency used for the purpose of compenSating the driver for a ride.
 * ****Wallet****: virtual holder for a user QR-Bucks.
+* ****Vehicle Registration Number****: Unique number representing a vehicle.
 
 
 
