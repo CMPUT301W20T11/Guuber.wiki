@@ -2,7 +2,7 @@
 This page includes any special terminology used in this application as well as references to possible competitor products and our open source licenses concerning this project.
 
 ## Terminology 
-* ****Profile****: User details including, but not limited to, a user's username, phone number, email, and registered vehicle if Available.
+* ****Profile****: User details including, but not limited to, a user's username, a users password, phone number, email,  rating, and if they are a driver, their driver status [available/unavailable] , and their registered vehicle number.
 * ****Driver****: A person who drives the rider from location A to location B.
 * ****Rider****: A person who is driven from location A to location B.
 * ****Username****: A unique (minimum 5) character string that distinguishes every user of the application, used to sign into and create a profile on our application.
@@ -13,8 +13,8 @@ This page includes any special terminology used in this application as well as r
 * ****Thumbs Up****: A type of rating, emblematic of a positive experience given from user to another. 
 * ****Thumbs Down****:A type of rating, emblematic of a negative experience given from user to another. 
 * ****Pickup Location****: Current location of a Rider and the location where a driver is meant to pick up said Rider.
-* ****Dropoff Location****: Location where driver is meant to drop off a Rider.
-* ****Make Request****: Riders can request for ride to their drop off location.
+* ****Drop-off Location****: Location where driver is meant to drop off a Rider.
+* ****Make Request****: Riders can request for a ride from their pickup location to their drop off location.
 * ****Cancel Request****: A request made can be canceled
 * ****Current Requests****: Pending for ride offer.
 * ****Profile****: Comprised of a users personal information/
