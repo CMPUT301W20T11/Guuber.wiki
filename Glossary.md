@@ -38,7 +38,7 @@ This page includes any special terminology used in this application as well as r
 * [The Bus](https://www.edmonton.ca/edmonton-transit-system-ets.aspx)
 
 ## Citations
-Some terminology defintions lifted/paraphrased from the following:
+Some terminology definitions lifted/paraphrased from the following:
 * [Oxford English Dictionary](https://www.oxfordlearnersdictionaries.com/us/)
 
 ## Licences
