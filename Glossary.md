@@ -12,21 +12,20 @@ This page includes any special terminology used in this application as well as r
 * ****Rating****: Comprised of a number of thumbs up and thumbs down given from users to other users.
 * ****Thumbs Up****: A type of rating, emblematic of a positive experience given from user to another. 
 * ****Thumbs Down****:A type of rating, emblematic of a negative experience given from user to another. 
-* ****Pickup Location****: Current location of a Rider and the location where a driver is meant to pick up said Rider.
+* ****Vehicle Registration Number****: Unique number representing a vehicle.
+* ****Pickup Location****: pickup location of a Rider and the location where a driver is meant to pick up said Rider.
 * ****Drop-off Location****: Location where driver is meant to drop off a Rider.
 * ****Make Request****: Riders can request for a ride from their pickup location to their drop off location.
-* ****Cancel Request****: A request made can be canceled
+* ****Cancel Request****: A request made can be canceled up until the driver arrives at pickup location
 * ****Current Requests****: Pending for ride offer.
-* ****Profile****: Comprised of a users personal information/
 * ****Trips****: A list of previous transactions involving the user.
 * ****Estimated Fare****: The estimated price for the request.
 * ****Tip****: The amount you want to add on top of the estimated fare.
-* ****Accept****: An option to accept when a driver offer a ride.
-* ****Decline****: An option to refuse when a driver offer a ride.
+* ****Accept****: An option to accept when a driver offers a ride.
+* ****Decline****: An option to refuse when a driver offers a ride.
 * ****Offer Ride****: Offer a ride for a request. 
-* ****QR-Bucks****: This is an In-app currency used for the purpose of compenSating the driver for a ride.
-* ****Wallet****: virtual holder for a user QR-Bucks.
-* ****Vehicle Registration Number****: Unique number representing a vehicle.
+* ****QR-Bucks****: This is an In-app currency used for the purpose of compensating the driver for a ride.
+* ****Wallet****: virtual holder for a users QR-Bucks.
 
 
 
