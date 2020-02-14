@@ -1,8 +1,8 @@
 ## Abstract
-This page includes any special terminology used in this application as well as references to possible competitor products and our open source licences concerning this project.
+This page includes any special terminology used in this application as well as references to possible competitor products and our open source licenses concerning this project.
 
 ## Terminology 
-* ****Profile****: User details that include but are not limited to a user's name, phone mber, email, transaction history, and registered vehicle if Available.
+* ****Profile****: User details including, but not limited to, a user's username, phone number, email, and registered vehicle if Available.
 * ****Driver****: A person who drives the rider from location A to location B.
 * ****Rider****: A person who is driven from location A to location B.
 * ****Username****: A unique (minimum 5) character string that distinguishes every user of the application, used to sign into and create a profile on our application.
