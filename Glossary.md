@@ -36,6 +36,7 @@ This page includes any special terminology used in this application as well as r
 * [Gett](https://play.google.com/store/apps/details?id=com.gettaxi.android&hl=en_CA)
 * [Turo](https://turo.com/en-us/search?country=CA&defaultZoomLevel=11&delivery=false&endDate=02%2F18%2F2020&endTime=10%3A00&international=true&isMapSearch=false&itemsPerPage=200&latitude=51.04473309999999&location=Calgary%2C%20AB%2C%20Canada&locationType=City&longitude=-114.07188309999998&maximumDistanceInMiles=50&region=AB&sortType=RELEVANCE&startDate=02%2F15%2F2020&startTime=10%3A00&utm_campaign=gs%3Arpr%3Abo%3Acarshare%3Aab%3Acan-en%3Awd&utm_medium=cpc&utm_source=google&utm_term=rideshare%3Aac33%3Alp1)
 * [Wingz](https://www.wingz.me/drivers-2/)
+* [The Bus](https://www.edmonton.ca/edmonton-transit-system-ets.aspx)
 
 ## Licences
 * [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
