@@ -17,7 +17,7 @@ This page includes any special terminology used in this application as well as r
 * ****Cancel Request****: A request made can be canceled
 * ****Current Requests****: Pending for ride offer.
 * ****Profile****: Comprised of a users personal information/
-* ****Trips****: The number of transactions...
+* ****Trips****: A list of previous transactions involving the user.
 * ****Estimated Fare****: The estimated price for the request.
 * ****Tip****: The amount you want to add on top of the estimated fare.
 * ****Accept****: An option to accept when a driver offer a ride.
