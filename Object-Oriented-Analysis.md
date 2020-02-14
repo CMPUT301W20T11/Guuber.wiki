@@ -1,2 +1,2 @@
 ### UML Diagram
-![](https://i.imgur.com/Ga8SZDG.png)
+![](https://i.imgur.com/AgdxrFe.png)
