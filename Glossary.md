@@ -38,3 +38,4 @@ This page includes any special terminology used in this application as well as r
 * [Wingz](https://www.wingz.me/drivers-2/)
 
 ## Licences
+* [Apache License 2.0) (http://www.apache.org/licenses/LICENSE-2.0)
