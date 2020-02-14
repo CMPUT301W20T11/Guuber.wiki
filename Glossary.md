@@ -2,6 +2,7 @@
 This page includes any special terminology used in this application as well as references to possible competitor products and our open source licences concerning this project.
 
 ## Terminology 
+* ****Profile****: User details that include but are not limited to a user's name, phone mber, email, transaction history, and registered vehicle if Available.
 * ****Driver****: A person who drives the rider from location A to location B.
 * ****Rider****: A person who is driven from location A to location B.
 * ****Username****: A unique (minimum 5) character string that distinguishes every user of the application, used to sign into and create a profile on our application.
@@ -23,6 +24,9 @@ This page includes any special terminology used in this application as well as r
 * ****Accept****: An option to accept when a driver offer a ride.
 * ****Decline****: An option to refuse when a driver offer a ride.
 * ****Offer Ride****: Offer a ride for a request. 
+* ****QR-Bucks****: This is an In-app currency used for the purpose of compenSating the driver for a ride.
+* ****Wallet****: virtual holder for a user QR-Bucks.
+
 
 
 ## Competitor Products
