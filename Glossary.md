@@ -1,5 +1,3 @@
-# Glossary
-
 ## Abstract
 This page includes any special terminology used in this application as well as references to possible competitor products and our open source licences concerning this project.
 
