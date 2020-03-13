@@ -9,5 +9,7 @@ Project Part 2
  
 
 Project Part 3
-* Comming Soon...
-
+* [Product Backlog](https://github.com/CMPUT301W20T11/Guuber/projects/1)
+* [Storyboards and Mockups](https://github.com/CMPUT301W20T11/Guuber/wiki/Storyboard-and-Mockup)
+* [Object Oriented Analysis](https://github.com/CMPUT301W20T11/Guuber/wiki/Object-Oriented-Analysis)
+* [Glossary](https://github.com/CMPUT301W20T11/Guuber/wiki/Glossary)
