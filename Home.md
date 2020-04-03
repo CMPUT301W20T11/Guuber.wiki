@@ -20,5 +20,5 @@ Project Part 4
 * [Product Backlog](https://github.com/CMPUT301W20T11/Guuber/projects/1)
 * [Storyboards and Mockups ~ Part 4](https://github.com/CMPUT301W20T11/Guuber/wiki/Storyboard-and-Mockup-~-Part-4)
 * [Object Oriented Analysis ~ Part 4](https://github.com/CMPUT301W20T11/Guuber/wiki/Object-Oriented-Analysis-~-Part-4)
-* [Sprint Planning and Reviews ~ Part 4](https://docs.google.com/spreadsheets/d/1fQXFJwCmNLMd8ufj15v9PSHwcxb0Fdwjoa5TRLH5Bk4/edit?usp=sharing)
+* [Sprint Planning and Reviews ~ Part 4](https://docs.google.com/spreadsheets/d/1YlWIfoIFK3wQ-CFAjqHxF-Jpf9UKFP1A0AkoJESK_QE/edit#gid=0)
 * [Video Demo](https://www.youtube.com/watch?v=Rfg8hfWfUoU)
