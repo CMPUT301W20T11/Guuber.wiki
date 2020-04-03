@@ -21,4 +21,3 @@ Project Part 4
 * [Storyboards and Mockups ~ Part 4](https://github.com/CMPUT301W20T11/Guuber/wiki/Storyboard-and-Mockup-~-Part-4)
 * [Object Oriented Analysis ~ Part 4](https://github.com/CMPUT301W20T11/Guuber/wiki/Object-Oriented-Analysis-~-Part-4)
 * [Sprint Planning and Reviews ~ Part 4](https://docs.google.com/spreadsheets/d/1fQXFJwCmNLMd8ufj15v9PSHwcxb0Fdwjoa5TRLH5Bk4/edit?usp=sharing)
-* [User Story Progress ~ Part 4](https://docs.google.com/spreadsheets/d/1sbBddmz6F4EI6kV3PF2vlKSgAbHhOrcjczerI5Bxsy0/edit?usp=sharing)
